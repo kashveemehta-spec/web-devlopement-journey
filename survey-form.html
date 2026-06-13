@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>freeCode camp survey form</title>
+  </head>
+  <body>
+    <h1 id="title">FreeCode camp survey form</h1>
+    <p id="description">Thank you for taking the time to help us improve the platform</p>
+    <form id="survey-form">
+     <label id="name-label">Name</label> <input id="name" type="text" required placeholder="Enter namr here">
+     <br><br>
+     <label id="email-label">Email</label> <input type="email" id="email" required placeholder="example@email.com">
+     <br><br>
+     <label id="number-label">Age (optional):</label>
+          <input type="number" id="number" min="3" max="100" placeholder="Age" />
+     <br><br>
+     <p>Which option best describes your current role?</p>
+
+     <select id="dropdown">
+      <option selected value="select-current-role">Select Current role</option>
+      <option value="student">Student</option>
+      <option value="full-time-job">Full time job</option>
+      <option value="full-time-learner">Full time learner</option>
+      <option value="prefer-not-to-say">Prefer not to say</option>
+      <option value="other">Other</option>
+      </select>
+
+      <p>Would you recommend freeCodeCamp to a friend?</p>
+
+
+      <input id="yes-option" type="radio" name="recommend" value="yes" />
+          <label for="yes-option">Yes</label>
+      <input id="maybe-option" type="radio" name="recommend" value="maybe" />
+          <label for="maybe-option">Maybe</label>
+
+      <input id="not-sure-option" type="radio" name="recommend" value="not-sure" />
+          <label for="not-sure-option">Not sure</label>
+
+      <p>  What is your favorite feature of freeCodeCamp?</p>  
+
+      <select id="dropdown"> 
+        <option selected value="select-an-option">Select an option</option>
+        <option value="projects">Projects</option>
+        <option value="community">Community</option>
+        <option  value="challenges">Challenges</option>
+        <option value="open-source">Open source</option></select>
+
+        <p>What is your favorite feature of freeCodeCamp?</p>
+
+        <input type="checkbox" id="front-end=projects" name="choice" value="front-end-projects">
+        <label for="">Front-End Projects</label>
+
+        <input type="checkbox" id="bank-end-projects" name="choice" value="bank-end-projects">
+        <label for="bank-end-projects">Back-end Projects</label>
+
+        <input type="checkbox" id="data visualization" name="choice" value="data visualization">
+        <label for="data visualization">Data visualization</label>
+
+        <input type="checkbox" id="challenges" name="choice" value="challenges">
+        <label for="challenges">Challenges</label>
+
+        <input type="checkbox" id="open-source-community" name="choice" value="open-source-community">
+        <label for="open-source-community">Open source community</label>
+
+        <input type="checkbox" id="gitter-help-rooms" name="choice" value="gitter-help-rooms">
+        <label for="gitter-help-rooms">Gitter help rooms</label>
+
+        <input type="checkbox" id="videos" name="choice" value="videos">
+        <label for="videos">Videos</label>
+
+        <input type="checkbox" id="city-meetups" name="choice" value="city-meetups">
+        <label for="city-meetups">City meetups</label>
+
+        <input type="checkbox" id="wiki" name="choice" value="wiki">
+        <label for="wiki">Wiki</label>
+
+        <input type="checkbox" id="forrum" name="choice" value="forrum">
+        <label for="forrum">Forrum</label>
+
+        <input type="checkbox" id="additional-coarses" name="choice" value="additional-coarses">
+        <label for="additional coarses">Additional coarses</label>
+
+        <p>Any comments or suggestions?</p>
+
+        <label for="comments">Other Comments?</label>
+        <textarea cols="30" rows="10" name="comments" id="comments"></textarea ">
+
+        <button id="submit">Submit</button>
+    </form>
+  </body>
+</html>
